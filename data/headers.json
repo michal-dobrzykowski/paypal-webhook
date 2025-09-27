@@ -1,0 +1,14 @@
+{
+  "content-length": "1995",
+  "correlation-id": "f84e08dd24611",
+  "paypal-transmission-id": "dce923ab-9b2f-11f0-b33e-13c10cfc5c28",
+  "paypal-transmission-sig": "PGt0PcIifvvTZlJSB9IysY3QeHB88ALEKMfEDpE/TVKEQyRQkCtAzt2Kl/eXB5ROXXs2pEWS5MQQUtU0lABfsiF1gi1t6Tzk+/Ff0kIn9FtuLKXwgLebCZFX9KJwbkwofzjslwJsLYU1fH+7mNrtc+GundrqtWTCh5HnxRa2/55oiluekQFNbMrS1IA00ZyT9dXs6ECrmBTeZ60j6JV0sAcksIRl+Nye2/GZ0pMQCsj/Eds01wnXhnqlkMRk1aVYRvzYjhFu2B7xod38Ttw/rTn/6yUovJav56tHQ3y7wINeCpZfUSofQrrkZi0F3obBabclfQxmE3zoZh1277tLdw==",
+  "paypal-auth-algo": "SHA256withRSA",
+  "paypal-cert-url": "https://api.paypal.com/v1/notifications/certs/CERT-360caa42-fca2a594-b0d12406",
+  "paypal-auth-version": "v2",
+  "paypal-transmission-time": "2025-09-26T23:23:52Z",
+  "content-type": "application/json",
+  "user-agent": "PayPal/AUHD-1.0-1",
+  "accept": "*/*",
+  "host": "webhook.site"
+}

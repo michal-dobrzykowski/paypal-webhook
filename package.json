@@ -1,0 +1,22 @@
+{
+  "name": "paypal-webhook",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "tunnel": "lt --port 8888",
+    "ngrok": "ngrok http 8888 --request-header-remove=x-forwarded-for --request-header-remove=x-forwarded-proto --request-header-remove=x-forwarded-port --request-header-remove=x-forwarded-host"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@ngrok/ngrok": "^1.5.2",
+    "buffer-crc32": "^1.0.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
